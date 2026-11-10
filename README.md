@@ -248,6 +248,7 @@ See En-Ru [glossary](GLOSSARY_EN-RU.md) for translate.
 * [aws-sdk-pandas](https://github.com/aws/aws-sdk-pandas) - Pandas on AWS.
 * [datasette](https://github.com/simonw/datasette) - An open source multi-tool for exploring and publishing data.
 * [optimus](https://github.com/hi-primus/optimus) - Agile Data Science Workflows made easy with PySpark.
+* [NextJSON](https://nextjson.com/) - Free online nested JSON parser, formatter and toolbox for inspecting drone telemetry and config data.
 
 ## Data Visualization
 
