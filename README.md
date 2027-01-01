@@ -98,6 +98,7 @@ See En-Ru [glossary](GLOSSARY_EN-RU.md) for translate.
 * [Orqa FPV.SkyDive](https://skydive.orqafpv.com/) - Orqa FPV's racing and freestyle simulator.
 * [RotorRush](http://rotorrush.com/) - :dollar: Formerly known as FPV Event. Subscription based simulator.
 * [VelociDrone](https://www.velocidrone.com/) - :dollar: Multiplayer FPV racing simulator.
+* [BotsTest AI Lab](https://ai.botstest.com/) - Free browser-based 3D robotics simulator with 74 official MuJoCo Menagerie robots, 35 3D scenes, 41 tiered tasks, and closed-loop PID/LQR/MPC/ADRC controllers.
 
 ## Software and Libraries
 
